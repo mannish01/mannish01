@@ -40,8 +40,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannish01&layout=compact&theme=tokyonight&hide_border=true&title_color=A5F3FC&text_color=CBD5E1" alt="Top languages" />
 </p>
 
-<p><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mannish01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6" alt="Profile trophies" /></a></p>
-
 </div>
 
 ### Blog posts
