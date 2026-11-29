@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Selected work">
+  <rect width="1200" height="380" fill="#0D0D0F"/>
+
+  <text x="64" y="58" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="13" letter-spacing="3" fill="#FF4B26">SELECTED WORK</text>
+  <text x="1136" y="58" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="12" letter-spacing="2" fill="#6E6E72">FOUR THINGS I BUILT</text>
+  <path d="M64 78H1136" stroke="#F2EFE6" stroke-opacity="0.24"/>
+
+  <rect x="52" y="172" width="1096" height="52" fill="#FF4B26"/>
+
+  <g font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="14" font-weight="700">
+    <text x="64" y="130" fill="#FF4B26">01</text>
+    <text x="64" y="204" fill="#0D0D0F">02</text>
+    <text x="64" y="272" fill="#FF4B26">03</text>
+    <text x="64" y="340" fill="#FF4B26">04</text>
+  </g>
+  <g font-family="Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#F2EFE6">
+    <text x="126" y="132">Portfolio</text>
+    <text x="126" y="206" fill="#0D0D0F">ApplyLens</text>
+    <text x="126" y="274">TaskFlow</text>
+    <text x="126" y="342">DsaJava</text>
+  </g>
+  <g font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="13">
+    <text x="470" y="130" fill="#9A9A96">Personal site · skills and projects</text>
+    <text x="470" y="204" fill="#240B05">AI opportunity intelligence</text>
+    <text x="470" y="272" fill="#9A9A96">Task management practice</text>
+    <text x="470" y="340" fill="#9A9A96">DSA in Java, one problem a day</text>
+  </g>
+  <g font-family="Helvetica Neue, Arial, sans-serif" font-size="22" text-anchor="end">
+    <text x="1124" y="132" fill="#FF4B26">→</text>
+    <text x="1124" y="206" fill="#0D0D0F">→</text>
+    <text x="1124" y="274" fill="#FF4B26">→</text>
+    <text x="1124" y="342" fill="#FF4B26">→</text>
+  </g>
+
+  <g stroke="#F2EFE6" stroke-opacity="0.16">
+    <path d="M64 164H1136"/><path d="M64 232H1136"/><path d="M64 300H1136"/>
+  </g>
+</svg>

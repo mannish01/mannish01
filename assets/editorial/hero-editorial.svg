@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Manish Kumar — frontend developer">
+  <rect width="1200" height="360" fill="#0D0D0F"/>
+  <rect x="880" y="0" width="320" height="360" fill="#FF4B26"/>
+  <rect x="856" y="0" width="24" height="360" fill="#1F3A93"/>
+
+  <text x="64" y="62" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="13" letter-spacing="3" fill="#FF4B26">MANISH KUMAR — FRONTEND DEVELOPER</text>
+
+  <g font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" letter-spacing="-4" fill="#F2EFE6">
+    <text x="58" y="168" font-size="92">MANISH</text>
+    <text x="58" y="252" font-size="92">KUMAR</text>
+  </g>
+  <rect x="64" y="274" width="184" height="7" fill="#FF4B26"/>
+  <path d="M64 318H824" stroke="#34343A" stroke-width="1"/>
+  <text x="64" y="346" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="14" fill="#9A9A96">React  ·  Flutter  ·  Java  ·  Open source</text>
+  <rect x="784" y="336" width="12" height="12" fill="#1F3A93"/>
+
+  <text transform="translate(1040 180) rotate(-90)" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="15" letter-spacing="3" fill="#0D0D0F">BUILDING FOR THE WEB</text>
+</svg>
