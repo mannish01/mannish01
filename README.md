@@ -16,7 +16,14 @@ I'm Manish, a frontend developer and second-year CSE (AI &amp; ML) student in In
 
 [Portfolio](https://github.com/mannish01/Portfolio) · [ApplyLens](https://github.com/mannish01/ApplyLens) · [TaskFlow](https://github.com/mannish01/TaskFlow) · [DsaJava](https://github.com/mannish01/DsaJava)
 
-<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/editorial/numbers-editorial.svg?v=5" alt="GitHub in numbers" width="100%" />
+### Numbers
+
+<p>
+  <a href="https://github.com/mannish01?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmannish01&query=%24.public_repos&label=repos&style=for-the-badge&labelColor=0D0D0F&color=FF4B26&logo=github&logoColor=F2EFE6" alt="Public repositories" /></a>
+  <a href="https://github.com/mannish01?tab=followers"><img src="https://img.shields.io/github/followers/mannish01?style=for-the-badge&labelColor=0D0D0F&color=1F3A93&logo=github&logoColor=F2EFE6" alt="Followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mannish01&label=views&color=FF4B26&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/badge/since-2024-1F3A93?style=for-the-badge&labelColor=0D0D0F&logo=github&logoColor=F2EFE6" alt="GitHub since 2024" />
+</p>
 
 ### Writing
 
