@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Featured projects">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080c17"/><stop offset="1" stop-color="#101027"/>
+    </linearGradient>
+    <radialGradient id="c" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.7"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="v" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.75"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="p" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f472b6" stop-opacity="0.65"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#34d399" stop-opacity="0.6"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.13"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.035"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+  </defs>
+  <rect width="1200" height="380" fill="url(#bg)"/>
+  <g filter="url(#soft)">
+    <circle cx="90" cy="40" r="140" fill="url(#c)"/>
+    <circle cx="1120" cy="80" r="150" fill="url(#v)"/>
+    <circle cx="260" cy="370" r="140" fill="url(#p)"/>
+    <circle cx="1000" cy="360" r="140" fill="url(#g)"/>
+  </g>
+  <text x="40" y="30" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#e2e8f0">FEATURED PROJECTS</text>
+  <text x="1160" y="30" text-anchor="end" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#8fa1b8">selected work</text>
+
+  <g stroke-width="1.5">
+    <rect x="40" y="48" width="540" height="146" rx="20" fill="url(#glass)" stroke="#67e8f9" stroke-opacity="0.5"/>
+    <rect x="620" y="48" width="540" height="146" rx="20" fill="url(#glass)" stroke="#c4b5fd" stroke-opacity="0.55"/>
+    <rect x="40" y="212" width="540" height="146" rx="20" fill="url(#glass)" stroke="#f9a8d4" stroke-opacity="0.5"/>
+    <rect x="620" y="212" width="540" height="146" rx="20" fill="url(#glass)" stroke="#6ee7b7" stroke-opacity="0.5"/>
+  </g>
+
+  <rect x="68" y="74" width="30" height="30" rx="9" fill="#22d3ee" fill-opacity="0.16" stroke="#67e8f9" stroke-opacity="0.5"/>
+  <text x="83" y="95" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" fill="#a5f3fc">P</text>
+  <text x="112" y="96" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="700" fill="#f1f5f9">Portfolio</text>
+  <text x="70" y="135" font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#a9b8cc">A personal site showcasing my skills and projects.</text>
+  <text x="70" y="170" font-family="monospace" font-size="12" fill="#7dd3fc">github.com/mannish01/Portfolio</text>
+
+  <rect x="648" y="74" width="30" height="30" rx="9" fill="#a78bfa" fill-opacity="0.16" stroke="#c4b5fd" stroke-opacity="0.5"/>
+  <text x="663" y="95" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" fill="#ddd6fe">A</text>
+  <text x="692" y="96" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="700" fill="#f1f5f9">ApplyLens</text>
+  <text x="650" y="135" font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#a9b8cc">AI-powered opportunity intelligence platform.</text>
+  <text x="650" y="170" font-family="monospace" font-size="12" fill="#c4b5fd">github.com/mannish01/ApplyLens</text>
+
+  <rect x="68" y="238" width="30" height="30" rx="9" fill="#f472b6" fill-opacity="0.16" stroke="#f9a8d4" stroke-opacity="0.5"/>
+  <text x="83" y="259" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" fill="#fbcfe8">T</text>
+  <text x="112" y="260" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="700" fill="#f1f5f9">TaskFlow</text>
+  <text x="70" y="299" font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#a9b8cc">A task management project built while learning the stack.</text>
+  <text x="70" y="334" font-family="monospace" font-size="12" fill="#f9a8d4">github.com/mannish01/TaskFlow</text>
+
+  <rect x="648" y="238" width="30" height="30" rx="9" fill="#34d399" fill-opacity="0.16" stroke="#6ee7b7" stroke-opacity="0.5"/>
+  <text x="663" y="259" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" fill="#a7f3d0">D</text>
+  <text x="692" y="260" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="700" fill="#f1f5f9">DsaJava</text>
+  <text x="650" y="299" font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#a9b8cc">Everyday DSA practice in Java — one problem at a time.</text>
+  <text x="650" y="334" font-family="monospace" font-size="12" fill="#6ee7b7">github.com/mannish01/DsaJava</text>
+</svg>
