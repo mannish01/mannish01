@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="What I'm doing now">
+  <rect width="1200" height="300" fill="#0D0D0F"/>
+  <rect x="0" y="0" width="14" height="300" fill="#FF4B26"/>
+
+  <text x="64" y="58" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="13" letter-spacing="3" fill="#FF4B26">NOW / 2026</text>
+  <text x="1136" y="58" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="12" letter-spacing="2" fill="#6E6E72">CURRENTLY</text>
+  <path d="M64 78H1136" stroke="#F2EFE6" stroke-opacity="0.24"/>
+
+  <text x="58" y="156" font-family="Helvetica Neue, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="-2" fill="#F2EFE6">Learning in public.</text>
+
+  <g stroke="#F2EFE6" stroke-opacity="0.14">
+    <path d="M404 190V262"/><path d="M780 190V262"/>
+  </g>
+
+  <text x="64" y="212" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="12" letter-spacing="3" fill="#FF4B26">LEARNING</text>
+  <text x="64" y="250" font-family="Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="600" fill="#F2EFE6">React · Flutter · PHP</text>
+
+  <text x="430" y="212" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="12" letter-spacing="3" fill="#1F3A93">BUILDING</text>
+  <text x="430" y="250" font-family="Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="600" fill="#F2EFE6">Small, complete projects</text>
+
+  <text x="806" y="212" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="12" letter-spacing="3" fill="#FF4B26">ASK ME ABOUT</text>
+  <text x="806" y="250" font-family="Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="600" fill="#F2EFE6">React · UI · DSA in Java</text>
+
+  <rect x="1124" y="278" width="12" height="12" fill="#1F3A93"/>
+</svg>

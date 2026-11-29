@@ -6,7 +6,9 @@
 
 I'm Manish, a frontend developer and second-year CSE (AI &amp; ML) student in India. I care about typography, fast interfaces, and the small details that make a page feel considered.
 
-**Stack** — React · TypeScript · Flutter · PHP · Node.js · MySQL · Git
+<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/editorial/now-editorial.svg?v=5" alt="What I'm working on now" width="100%" />
+
+<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/editorial/stack-editorial.svg?v=5" alt="Tools I work with" width="100%" />
 
 ### Selected work
 
@@ -14,12 +16,18 @@ I'm Manish, a frontend developer and second-year CSE (AI &amp; ML) student in In
 
 [Portfolio](https://github.com/mannish01/Portfolio) · [ApplyLens](https://github.com/mannish01/ApplyLens) · [TaskFlow](https://github.com/mannish01/TaskFlow) · [DsaJava](https://github.com/mannish01/DsaJava)
 
+<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/editorial/numbers-editorial.svg?v=5" alt="GitHub in numbers" width="100%" />
+
 ### Writing
 
 <!-- BLOG-POST-LIST:START -->
 <!-- BLOG-POST-LIST:END -->
 
 [Hashnode](https://hashnode.com/@manishx01)
+
+<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/editorial/contact-editorial.svg?v=5" alt="Contact Manish" width="100%" />
+
+[manishkumar383904@gmail.com](mailto:manishkumar383904@gmail.com)
 
 ### Elsewhere
 

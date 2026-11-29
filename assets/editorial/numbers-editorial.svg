@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="GitHub in numbers">
+  <rect width="1200" height="280" fill="#0D0D0F"/>
+
+  <text x="64" y="58" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="13" letter-spacing="3" fill="#FF4B26">NUMBERS</text>
+  <text x="1136" y="58" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="12" letter-spacing="2" fill="#6E6E72">SINCE FEB 2024</text>
+  <path d="M64 78H1136" stroke="#F2EFE6" stroke-opacity="0.24"/>
+
+  <g stroke="#F2EFE6" stroke-opacity="0.14">
+    <path d="M316 108V244"/><path d="M592 108V244"/><path d="M868 108V244"/>
+  </g>
+
+  <g font-family="Helvetica Neue, Arial, sans-serif" font-size="80" font-weight="800" letter-spacing="-3">
+    <text x="64" y="186" fill="#F2EFE6">17</text>
+    <text x="340" y="186" fill="#6E6E72">0</text>
+    <text x="616" y="186" fill="#FF4B26">151</text>
+    <text x="892" y="186" fill="#1F3A93">2024</text>
+  </g>
+  <g font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="12" letter-spacing="2" fill="#9A9A96">
+    <text x="64" y="222">PUBLIC REPOS</text>
+    <text x="340" y="222">FOLLOWERS</text>
+    <text x="616" y="222">PROFILE VIEWS</text>
+    <text x="892" y="222">STARTED ON GITHUB</text>
+  </g>
+
+  <path d="M64 252H1136" stroke="#F2EFE6" stroke-opacity="0.16"/>
+  <rect x="64" y="264" width="80" height="4" fill="#FF4B26"/>
+</svg>

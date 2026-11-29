@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Tools I work with">
+  <rect width="1200" height="300" fill="#0D0D0F"/>
+  <rect x="0" y="0" width="10" height="300" fill="#1F3A93"/>
+
+  <text x="64" y="58" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="13" letter-spacing="3" fill="#FF4B26">STACK</text>
+  <text x="1136" y="58" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="12" letter-spacing="2" fill="#6E6E72">WHAT I WORK WITH</text>
+  <path d="M64 78H1136" stroke="#F2EFE6" stroke-opacity="0.24"/>
+
+  <g font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="15" fill="#F2EFE6">
+    <rect x="64" y="108" width="8" height="8" fill="#FF4B26"/><text x="84" y="118">React</text>
+    <rect x="200" y="108" width="8" height="8" fill="#1F3A93"/><text x="220" y="118">JavaScript</text>
+    <rect x="336" y="108" width="8" height="8" fill="#FF4B26"/><text x="356" y="118">TypeScript</text>
+    <rect x="472" y="108" width="8" height="8" fill="#1F3A93"/><text x="492" y="118">HTML5</text>
+    <rect x="608" y="108" width="8" height="8" fill="#FF4B26"/><text x="628" y="118">CSS3</text>
+    <rect x="744" y="108" width="8" height="8" fill="#1F3A93"/><text x="764" y="118">Tailwind</text>
+    <rect x="880" y="108" width="8" height="8" fill="#FF4B26"/><text x="900" y="118">Bootstrap</text>
+    <rect x="1016" y="108" width="8" height="8" fill="#1F3A93"/><text x="1036" y="118">Svelte</text>
+
+    <rect x="64" y="190" width="8" height="8" fill="#1F3A93"/><text x="84" y="200">Flutter</text>
+    <rect x="200" y="190" width="8" height="8" fill="#FF4B26"/><text x="220" y="200">Dart</text>
+    <rect x="336" y="190" width="8" height="8" fill="#1F3A93"/><text x="356" y="200">PHP</text>
+    <rect x="472" y="190" width="8" height="8" fill="#FF4B26"/><text x="492" y="200">Node.js</text>
+    <rect x="608" y="190" width="8" height="8" fill="#1F3A93"/><text x="628" y="200">MySQL</text>
+    <rect x="744" y="190" width="8" height="8" fill="#FF4B26"/><text x="764" y="200">C++</text>
+    <rect x="880" y="190" width="8" height="8" fill="#1F3A93"/><text x="900" y="200">Git</text>
+    <rect x="1016" y="190" width="8" height="8" fill="#FF4B26"/><text x="1036" y="200">Linux</text>
+  </g>
+
+  <path d="M64 238H1136" stroke="#F2EFE6" stroke-opacity="0.16"/>
+  <text x="64" y="270" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="12" letter-spacing="2" fill="#9A9A96">CURRENTLY LEARNING: REACT · FLUTTER · PHP</text>
+  <rect x="1124" y="258" width="12" height="12" fill="#FF4B26"/>
+</svg>

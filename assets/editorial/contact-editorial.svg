@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Contact Manish">
+  <rect width="1200" height="260" fill="#0D0D0F"/>
+  <rect x="796" y="0" width="24" height="260" fill="#1F3A93"/>
+  <rect x="820" y="0" width="380" height="260" fill="#FF4B26"/>
+
+  <text x="64" y="58" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="13" letter-spacing="3" fill="#1F3A93">CONTACT</text>
+
+  <g font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="54" letter-spacing="-2">
+    <text x="58" y="146" fill="#F2EFE6">Have an idea?</text>
+    <text x="58" y="210" fill="#FF4B26">Let's build it.</text>
+  </g>
+  <rect x="64" y="236" width="12" height="12" fill="#1F3A93"/>
+
+  <text x="850" y="86" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="12" letter-spacing="3" fill="#0D0D0F">EMAIL</text>
+  <text x="850" y="132" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="16" fill="#0D0D0F">manishkumar383904@gmail.com</text>
+  <path d="M850 156H1170" stroke="#0D0D0F" stroke-opacity="0.45"/>
+  <text x="850" y="198" font-family="Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#0D0D0F">GET IN TOUCH →</text>
+</svg>
