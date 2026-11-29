@@ -3,13 +3,13 @@
 <img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/glass-hero.svg" alt="Manish Kumar — Frontend Developer" width="100%" />
 
 <p>
-  <a href="https://github.com/mannish01?tab=repositories"><img src="https://img.shields.io/github/repos/mannish01?style=for-the-badge&logo=github&logoColor=white&label=repos&color=22D3EE" alt="Repositories" /></a>
+  <a href="https://github.com/mannish01?tab=repositories"><img src="https://img.shields.io/badge/repos-17-22D3EE?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
   <a href="https://github.com/mannish01?tab=followers"><img src="https://img.shields.io/github/followers/mannish01?style=for-the-badge&logo=github&logoColor=white&label=followers&color=A78BFA" alt="Followers" /></a>
-  <a href="https://github.com/mannish01"><img src="https://img.shields.io/github/following/mannish01?style=for-the-badge&logo=github&logoColor=white&label=following&color=F472B6" alt="Following" /></a>
+  <a href="https://github.com/mannish01"><img src="https://img.shields.io/badge/following-1-F472B6?style=for-the-badge&logo=github&logoColor=white" alt="Following" /></a>
   <img src="https://komarev.com/ghpvc/?username=mannish01&label=profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
 
-<sub>✦ Glass edition · designed for the dark side of GitHub ✦</sub>
+<sub>✦ Glass edition · built with gradients and a little bit of blur ✦</sub>
 
 </div>
 
