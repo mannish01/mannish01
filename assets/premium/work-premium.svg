@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="Selected work">
+  <defs>
+    <radialGradient id="g" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c9a874" stop-opacity="0.11"/><stop offset="1" stop-color="#c9a874" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="430" fill="#0a0a0c"/>
+  <ellipse cx="1150" cy="20" rx="320" ry="200" fill="url(#g)"/>
+  <rect x="40" y="28" width="1120" height="382" rx="4" fill="none" stroke="#c9a874" stroke-opacity="0.28"/>
+  <text x="84" y="68" font-family="Segoe UI, system-ui, sans-serif" font-size="11" letter-spacing="4" fill="#c9a874">03 — SELECTED WORK</text>
+  <text x="1116" y="68" text-anchor="end" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#8d857a">a few things I've made</text>
+  <path d="M84 82H1116" stroke="#c9a874" stroke-opacity="0.14"/>
+
+  <g font-family="monospace" font-size="13" fill="#c9a874">
+    <text x="84" y="146">01</text><text x="84" y="220">02</text><text x="84" y="294">03</text><text x="84" y="368">04</text>
+  </g>
+  <g font-family="Georgia, serif" font-size="26" fill="#f1e9d9">
+    <text x="148" y="146">Portfolio</text><text x="148" y="220">ApplyLens</text><text x="148" y="294">TaskFlow</text><text x="148" y="368">DsaJava</text>
+  </g>
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#928a7e">
+    <text x="148" y="170">A personal site showcasing skills and projects.</text>
+    <text x="148" y="244">AI-powered opportunity intelligence platform.</text>
+    <text x="148" y="318">Task management built while learning the stack.</text>
+    <text x="148" y="392">Everyday DSA practice in Java, one problem at a time.</text>
+  </g>
+  <g font-family="Georgia, serif" font-size="22" fill="#c9a874" text-anchor="end">
+    <text x="1116" y="150">↗</text><text x="1116" y="224">↗</text><text x="1116" y="298">↗</text><text x="1116" y="372">↗</text>
+  </g>
+  <g stroke="#c9a874" stroke-opacity="0.13">
+    <path d="M84 184H1116"/><path d="M84 258H1116"/><path d="M84 332H1116"/>
+  </g>
+</svg>
