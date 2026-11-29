@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/premium/hero-premium.svg" alt="Manish Kumar — Frontend Developer" width="100%" />
+<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/premium/hero-premium.svg?v=2" alt="Manish Kumar — Frontend Developer" width="100%" />
 
 <p>
   <a href="https://github.com/mannish01?tab=repositories"><img src="https://img.shields.io/badge/repos-17-0A0A0C?style=flat-square&labelColor=C9A874&logo=github&logoColor=EDE2C8" alt="Repositories" /></a>
@@ -12,16 +12,16 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/premium/about-premium.svg" alt="About Manish Kumar" width="100%" />
+<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/premium/about-premium.svg?v=2" alt="About Manish Kumar" width="100%" />
 
 <p align="center">
   <a href="https://hashnode.com/@manishx01">Writing</a> ·
   <a href="mailto:manishkumar383904@gmail.com">Get in touch</a>
 </p>
 
-<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/premium/toolkit-premium.svg" alt="Tools: React, JavaScript, TypeScript, HTML5, CSS3, Tailwind, Bootstrap, Svelte, Flutter, Dart, PHP, Node.js, MySQL, C++, Git, Linux" width="100%" />
+<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/premium/toolkit-premium.svg?v=2" alt="Tools: React, JavaScript, TypeScript, HTML5, CSS3, Tailwind, Bootstrap, Svelte, Flutter, Dart, PHP, Node.js, MySQL, C++, Git, Linux" width="100%" />
 
-<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/premium/work-premium.svg" alt="Selected work: Portfolio, ApplyLens, TaskFlow, DsaJava" width="100%" />
+<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/premium/work-premium.svg?v=2" alt="Selected work: Portfolio, ApplyLens, TaskFlow, DsaJava" width="100%" />
 
 <p align="center">
   <a href="https://github.com/mannish01/Portfolio">Portfolio</a> ·
