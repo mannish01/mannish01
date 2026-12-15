@@ -28,18 +28,28 @@
 
 <h2>Contact</h2>
 
-<p>
-  <img src="https://api.iconify.design/mdi/email.svg?width=22" alt="" width="20" height="20" align="top" border="0" />
-  <strong>Email</strong> — <a href="mailto:manishkumar383904@gmail.com">manishkumar383904@gmail.com</a><br />
-  <img src="https://api.iconify.design/mdi/link.svg?width=22" alt="" width="20" height="20" align="top" border="0" />
-  <strong>Portfolio</strong> — <a href="https://portfolio-vx8y.onrender.com">portfolio-vx8y.onrender.com</a><br />
-  <img src="https://api.iconify.design/simple-icons/github.svg?width=22" alt="" width="20" height="20" align="top" border="0" />
-  <strong>GitHub</strong> — <a href="https://github.com/mannish01">github.com/mannish01</a><br />
-  <img src="https://api.iconify.design/simple-icons/linkedin.svg?width=22" alt="" width="20" height="20" align="top" border="0" />
-  <strong>LinkedIn</strong> — <a href="https://linkedin.com/in/mannish01">linkedin.com/in/mannish01</a><br />
-  <img src="https://api.iconify.design/simple-icons/leetcode.svg?width=22" alt="" width="20" height="20" align="top" border="0" />
-  <strong>LeetCode</strong> — <a href="https://leetcode.com/u/MANISHX01/">leetcode.com/u/MANISHX01/</a>
-</p>
+<table cellspacing="0" cellpadding="0" border="0">
+<tr>
+  <td valign="top" width="24"><img src="https://api.iconify.design/mdi/email.svg?width=22" alt="" width="18" height="18" /></td>
+  <td valign="top"><strong>Email</strong> — <a href="mailto:manishkumar383904@gmail.com">manishkumar383904@gmail.com</a></td>
+</tr>
+<tr>
+  <td valign="top" width="24"><img src="https://api.iconify.design/mdi/link.svg?width=22" alt="" width="18" height="18" /></td>
+  <td valign="top"><strong>Portfolio</strong> — <a href="https://portfolio-vx8y.onrender.com">portfolio-vx8y.onrender.com</a></td>
+</tr>
+<tr>
+  <td valign="top" width="24"><img src="https://api.iconify.design/simple-icons/github.svg?width=22" alt="" width="18" height="18" /></td>
+  <td valign="top"><strong>GitHub</strong> — <a href="https://github.com/mannish01">github.com/mannish01</a></td>
+</tr>
+<tr>
+  <td valign="top" width="24"><img src="https://api.iconify.design/simple-icons/linkedin.svg?width=22" alt="" width="18" height="18" /></td>
+  <td valign="top"><strong>LinkedIn</strong> — <a href="https://linkedin.com/in/mannish01">linkedin.com/in/mannish01</a></td>
+</tr>
+<tr>
+  <td valign="top" width="24"><img src="https://api.iconify.design/simple-icons/leetcode.svg?width=22" alt="" width="18" height="18" /></td>
+  <td valign="top"><strong>LeetCode</strong> — <a href="https://leetcode.com/u/MANISHX01/">leetcode.com/u/MANISHX01/</a></td>
+</tr>
+</table>
 
 ### Elsewhere
 
