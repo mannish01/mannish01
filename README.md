@@ -30,23 +30,23 @@
 
 <table cellspacing="0" cellpadding="0" border="0">
 <tr>
-  <td valign="top" width="24"><img src="https://api.iconify.design/mdi/email.svg?width=22" alt="" width="18" height="18" /></td>
+  <td valign="top" width="24"><img src="https://api.iconify.design/mdi/email.svg?width=22&color=%23F2EFE6" alt="" width="18" height="18" /></td>
   <td valign="top"><strong>Email</strong> — <a href="mailto:manishkumar383904@gmail.com">manishkumar383904@gmail.com</a></td>
 </tr>
 <tr>
-  <td valign="top" width="24"><img src="https://api.iconify.design/mdi/link.svg?width=22" alt="" width="18" height="18" /></td>
+  <td valign="top" width="24"><img src="https://api.iconify.design/mdi/link.svg?width=22&color=%23F2EFE6" alt="" width="18" height="18" /></td>
   <td valign="top"><strong>Portfolio</strong> — <a href="https://portfolio-vx8y.onrender.com">portfolio-vx8y.onrender.com</a></td>
 </tr>
 <tr>
-  <td valign="top" width="24"><img src="https://api.iconify.design/simple-icons/github.svg?width=22" alt="" width="18" height="18" /></td>
+  <td valign="top" width="24"><img src="https://api.iconify.design/simple-icons/github.svg?width=22&color=%23F2EFE6" alt="" width="18" height="18" /></td>
   <td valign="top"><strong>GitHub</strong> — <a href="https://github.com/mannish01">github.com/mannish01</a></td>
 </tr>
 <tr>
-  <td valign="top" width="24"><img src="https://api.iconify.design/simple-icons/linkedin.svg?width=22" alt="" width="18" height="18" /></td>
+  <td valign="top" width="24"><img src="https://api.iconify.design/simple-icons/linkedin.svg?width=22&color=%23F2EFE6" alt="" width="18" height="18" /></td>
   <td valign="top"><strong>LinkedIn</strong> — <a href="https://linkedin.com/in/mannish01">linkedin.com/in/mannish01</a></td>
 </tr>
 <tr>
-  <td valign="top" width="24"><img src="https://api.iconify.design/simple-icons/leetcode.svg?width=22" alt="" width="18" height="18" /></td>
+  <td valign="top" width="24"><img src="https://api.iconify.design/simple-icons/leetcode.svg?width=22&color=%23F2EFE6" alt="" width="18" height="18" /></td>
   <td valign="top"><strong>LeetCode</strong> — <a href="https://leetcode.com/u/MANISHX01/">leetcode.com/u/MANISHX01/</a></td>
 </tr>
 </table>
