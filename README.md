@@ -28,6 +28,10 @@
 
 ### 📫 Contact
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/dashboard/contact-card.png" alt="Contact Manish" width="92%" />
+</p>
+
 - **Email:** [manishkumar383904@gmail.com](mailto:manishkumar383904@gmail.com)
 - **Portfolio:** [portfolio-vx8y.onrender.com](https://portfolio-vx8y.onrender.com)
 - **GitHub:** [github.com/mannish01](https://github.com/mannish01)
