@@ -28,15 +28,20 @@
 
 ### 📫 Contact
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/dashboard/contact-card-3.png" alt="Contact Manish" width="92%" />
-</p>
+<h2 style="font-family: 'Power-Block', 'Power', sans-serif; font-weight: bold;">Contact</h2>
 
-- **Email:** [manishkumar383904@gmail.com](mailto:manishkumar383904@gmail.com)
-- **Portfolio:** [portfolio-vx8y.onrender.com](https://portfolio-vx8y.onrender.com)
-- **GitHub:** [github.com/mannish01](https://github.com/mannish01)
-- **LinkedIn:** [in/mannish01](https://linkedin.com/in/mannish01)
-- **LeetCode:** [MANISHX01](https://leetcode.com/u/MANISHX01/)
+<p style="font-family: 'Script12 BT', 'Script 12 Pitch', cursive; font-size: 24px; line-height: 1.9;">
+  <img src="https://api.iconify.design/mdi/email.svg?width=22" alt="" style="vertical-align: middle;" />
+  <a href="mailto:manishkumar383904@gmail.com">Email — manishkumar383904@gmail.com</a><br />
+  <img src="https://api.iconify.design/mdi/link.svg?width=22" alt="" style="vertical-align: middle;" />
+  <a href="https://portfolio-vx8y.onrender.com">Portfolio — portfolio-vx8y.onrender.com</a><br />
+  <img src="https://api.iconify.design/simple-icons/github.svg?width=22" alt="" style="vertical-align: middle;" />
+  <a href="https://github.com/mannish01">GitHub — github.com/mannish01</a><br />
+  <img src="https://api.iconify.design/simple-icons/linkedin.svg?width=22" alt="" style="vertical-align: middle;" />
+  <a href="https://linkedin.com/in/mannish01">LinkedIn — linkedin.com/in/mannish01</a><br />
+  <img src="https://api.iconify.design/simple-icons/leetcode.svg?width=22" alt="" style="vertical-align: middle;" />
+  <a href="https://leetcode.com/u/MANISHX01/">LeetCode — leetcode.com/u/MANISHX01/</a>
+</p>
 
 ### Elsewhere
 
