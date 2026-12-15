@@ -55,6 +55,9 @@ for icon_path, label, value in fields:
 
     icon = Image.open(icon_path).convert("RGBA")
     icon = ImageOps.contain(icon, (88, 88))
+    white_icon = Image.new("RGBA", icon.size, (240, 246, 252, 255))
+    white_icon.putalpha(icon.getchannel("A"))
+    icon = white_icon
     icon_x = tile[0] + (100 - icon.width) // 2
     icon_y = tile[1] + (100 - icon.height) // 2
     img.paste(icon, (icon_x, icon_y), icon)
@@ -66,6 +69,6 @@ for icon_path, label, value in fields:
 
     y += row_h
 
-out = os.path.join(OUT_DIR, "contact-card.png")
+out = os.path.join(OUT_DIR, "contact-card-2.png")
 img.convert("RGB").save(out)
 print(out, round(os.path.getsize(out) / 1024, 1), "KB")

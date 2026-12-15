@@ -29,7 +29,7 @@
 ### 📫 Contact
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/dashboard/contact-card.png" alt="Contact Manish" width="92%" />
+  <img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/dashboard/contact-card-2.png" alt="Contact Manish" width="92%" />
 </p>
 
 - **Email:** [manishkumar383904@gmail.com](mailto:manishkumar383904@gmail.com)
