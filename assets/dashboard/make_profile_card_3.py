@@ -16,10 +16,11 @@ ORANGE = (255, 122, 89, 255)
 FONT_MONO = "/usr/share/fonts/TTF/JetBrainsMonoNLNerdFontMono-Regular.ttf"
 FONT_MONO_BOLD = "/usr/share/fonts/TTF/JetBrainsMonoNLNerdFontMono-Bold.ttf"
 FONT_SCRIPT = "/tmp/script12/script 12 pitch bt.ttf"
+FONT_POWER = "/tmp/power.otf"
 
 f_title = ImageFont.truetype(FONT_MONO_BOLD, 26)
 f_label = ImageFont.truetype(FONT_MONO_BOLD, 26)
-f_heading = ImageFont.truetype(FONT_MONO_BOLD, 48)
+f_heading = ImageFont.truetype(FONT_POWER, 64)
 f_script = ImageFont.truetype(FONT_SCRIPT, 34)
 f_script_sub = ImageFont.truetype(FONT_SCRIPT, 48)
 f_quote = ImageFont.truetype(FONT_SCRIPT, 34)
@@ -69,6 +70,6 @@ draw.text((x0, y), "I'm curious, enthusiastic and a student most of the time.", 
 y += 62
 draw.text((x0, y), "The rest of the time I write code that others can read.", font=f_quote, fill=MUTED)
 
-out = os.path.join(OUT_DIR, "profile-card-3.png")
+out = os.path.join(OUT_DIR, "profile-card-4.png")
 img.convert("RGB").save(out)
 print(out, round(os.path.getsize(out) / 1024, 1), "KB")

@@ -23,7 +23,7 @@
 - Open to **software engineering, backend and full-stack** opportunities
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/dashboard/profile-card-3.png" alt="Manish profile card" width="92%" />
+  <img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/dashboard/profile-card-4.png" alt="Manish profile card" width="92%" />
 </p>
 
 ### 📫 Contact
