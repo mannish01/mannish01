@@ -1,18 +1,22 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/editorial/hero-editorial.svg?v=6" alt="Manish Kumar — full-stack developer" width="100%" />
+<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/dashboard/hero-animated.gif" alt="Animated heatmap with a bouncing character" width="100%" />
 
 </div>
 
-I'm **Manish Kumar**, a B.Tech CSE (AI & ML) student at Sitamarhi Institute of Technology and a full-stack developer building practical products with React, TypeScript, Node.js, Java and Python.
+<h1 align="center">MANISH KUMAR</h1>
 
-> *Curious by nature. Engineer by practice.*
+<p align="center"><b>B.Tech CSE (AI &amp; ML)</b> · Sitamarhi Institute of Technology · Full-stack developer</p>
+
+<p align="center"><i>Curious by nature. Engineer by practice.</i></p>
+
+---
 
 ### 📊 GitHub dashboard
 
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=mannish01&show_icons=true&theme=dark&bg_color=0D0D0F&text=F2EFE6&icon_color=C8FF2E" alt="GitHub stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannish01&layout=compact&theme=dark&bg_color=0D0D0F&text=F2EFE6" alt="Top languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=mannish01&show_icons=true&theme=dark&bg_color=0D0D0F&text=F2EFE6&icon_color=C8FF2E" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannish01&layout=compact&theme=dark&bg_color=0D0D0F&text=F2EFE6" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -30,6 +34,8 @@ I'm **Manish Kumar**, a B.Tech CSE (AI & ML) student at Sitamarhi Institute of T
   <img src="https://img.shields.io/badge/since-2024-1F3A93?style=for-the-badge&labelColor=0D0D0F&logo=github&logoColor=F2EFE6" alt="GitHub since 2024" />
 </p>
 
+---
+
 ### 🚀 Impact
 
 - **B.Tech CSE (AI & ML)** — Sitamarhi Institute of Technology, 2023–2027, CGPA **8.51/10**
@@ -37,6 +43,8 @@ I'm **Manish Kumar**, a B.Tech CSE (AI & ML) student at Sitamarhi Institute of T
 - **3 flagship projects** — Portfolio, ApplyLens and TaskFlow, plus Travel Explorer
 - **Full-stack focus** — React / TypeScript frontends, Express / Node APIs, PostgreSQL / MongoDB / MySQL
 - **Open to** software engineering, backend and full-stack opportunities
+
+---
 
 ### 🧭 Experience
 
@@ -48,6 +56,8 @@ Explored data preprocessing, ML workflows, model evaluation and analytical probl
 `1 month` · `3rd Semester`  
 Built frontend for a travel ticket booking site and worked with PHP / CodeIgniter and database-backed routes.
 
+---
+
 ### 🛠️ Stack
 
 - **Languages:** JavaScript, TypeScript, Python, Java, C, PHP
@@ -56,12 +66,16 @@ Built frontend for a travel ticket booking site and worked with PHP / CodeIgnite
 - **Databases:** PostgreSQL, MongoDB, MySQL
 - **Tools:** Git, GitHub, VS Code, IntelliJ IDEA, Postman
 
+---
+
 ### 🚀 Selected work
 
 - **[Portfolio](https://github.com/mannish01/Portfolio)** — personal site with live projects, skills and contact form
 - **[ApplyLens](https://github.com/mannish01/ApplyLens)** — job and internship discovery platform with React, Express and PostgreSQL
 - **[TaskFlow](https://github.com/mannish01/TaskFlow)** — full-stack task manager with authentication, validation and tests
 - **[Travel Explorer](https://github.com/mannish01/Travel-Explorer)** — travel booking flow built with PHP and MySQL
+
+---
 
 ### 📫 Contact
 
