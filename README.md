@@ -26,11 +26,9 @@
   <img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/dashboard/profile-card-4.png" alt="Manish profile card" width="92%" />
 </p>
 
-### 📫 Contact
+<h2>Contact</h2>
 
-<h2 style="font-family: 'Power-Block', 'Power', sans-serif; font-weight: bold;">Contact</h2>
-
-<p style="font-family: 'Script12 BT', 'Script 12 Pitch', cursive; font-size: 24px; line-height: 1.9;">
+<p>
   <img src="https://api.iconify.design/mdi/email.svg?width=22" alt="" style="vertical-align: middle;" />
   <a href="mailto:manishkumar383904@gmail.com">Email — manishkumar383904@gmail.com</a><br />
   <img src="https://api.iconify.design/mdi/link.svg?width=22" alt="" style="vertical-align: middle;" />
