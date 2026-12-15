@@ -1,14 +1,37 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/dashboard/hero-animated.gif" alt="Animated heatmap with a bouncing character" width="100%" />
-
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/dashboard/banner.png" alt="Manish Kumar — full-stack developer" width="100%" />
+</p>
 
 <h1 align="center">MANISH KUMAR</h1>
 
 <p align="center"><b>B.Tech CSE (AI &amp; ML)</b> · Sitamarhi Institute of Technology · Full-stack developer</p>
 
 <p align="center"><i>Curious by nature. Engineer by practice.</i></p>
+
+---
+
+### 👨‍💻 About me
+
+- I build practical full-stack products with **React, TypeScript, Node.js, Java and Python**
+- Currently exploring **AI/ML workflows** and how to ship complete, usable projects
+- I care about clean UI, real databases and code that other people can actually run
+- Open to **software engineering, backend and full-stack** opportunities
+
+---
+
+### 🛠️ Tech
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,express,tailwind,postgresql,mongodb,mysql,python,java,c,git,github" alt="Tech stack" />
+  </a>
+</p>
+
+- **Languages:** JavaScript, TypeScript, Python, Java, C, PHP
+- **Frontend:** React, HTML5, CSS3, Tailwind CSS
+- **Backend:** Node.js, Express.js, REST APIs, Prisma ORM, CodeIgniter
+- **Databases:** PostgreSQL, MongoDB, MySQL
+- **Tools:** Git, GitHub, VS Code, IntelliJ IDEA, Postman
 
 ---
 
@@ -36,13 +59,34 @@
 
 ---
 
-### 🚀 Impact
+### 🚀 Top repositories
 
-- **B.Tech CSE (AI & ML)** — Sitamarhi Institute of Technology, 2023–2027, CGPA **8.51/10**
-- **2 internships** — NIELIT (Machine Learning) and Androwebstech (Full-Stack Web Development)
-- **3 flagship projects** — Portfolio, ApplyLens and TaskFlow, plus Travel Explorer
-- **Full-stack focus** — React / TypeScript frontends, Express / Node APIs, PostgreSQL / MongoDB / MySQL
-- **Open to** software engineering, backend and full-stack opportunities
+<table>
+<tr>
+<td align="center" width="50%">
+  <a href="https://github.com/mannish01/Portfolio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mannish01&repo=Portfolio&theme=dark&bg_color=0D0D0F&text=F2EFE6" alt="Portfolio" />
+  </a>
+</td>
+<td align="center" width="50%">
+  <a href="https://github.com/mannish01/ApplyLens">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mannish01&repo=ApplyLens&theme=dark&bg_color=0D0D0F&text=F2EFE6" alt="ApplyLens" />
+  </a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+  <a href="https://github.com/mannish01/TaskFlow">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mannish01&repo=TaskFlow&theme=dark&bg_color=0D0D0F&text=F2EFE6" alt="TaskFlow" />
+  </a>
+</td>
+<td align="center" width="50%">
+  <a href="https://github.com/mannish01/Travel-Explorer">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mannish01&repo=Travel-Explorer&theme=dark&bg_color=0D0D0F&text=F2EFE6" alt="Travel Explorer" />
+  </a>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -58,32 +102,7 @@ Built frontend for a travel ticket booking site and worked with PHP / CodeIgnite
 
 ---
 
-### 🛠️ Stack
-
-- **Languages:** JavaScript, TypeScript, Python, Java, C, PHP
-- **Frontend:** React, HTML5, CSS3, Tailwind CSS
-- **Backend:** Node.js, Express.js, REST APIs, Prisma ORM, CodeIgniter
-- **Databases:** PostgreSQL, MongoDB, MySQL
-- **Tools:** Git, GitHub, VS Code, IntelliJ IDEA, Postman
-
----
-
-### 🚀 Selected work
-
-- **[Portfolio](https://github.com/mannish01/Portfolio)** — personal site with live projects, skills and contact form
-- **[ApplyLens](https://github.com/mannish01/ApplyLens)** — job and internship discovery platform with React, Express and PostgreSQL
-- **[TaskFlow](https://github.com/mannish01/TaskFlow)** — full-stack task manager with authentication, validation and tests
-- **[Travel Explorer](https://github.com/mannish01/Travel-Explorer)** — travel booking flow built with PHP and MySQL
-
----
-
 ### 📫 Contact
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/mannish01/mannish01/main/assets/editorial/contact-editorial.svg?v=6" alt="Contact Manish" width="100%" />
-
-</div>
 
 - **Email:** [manishkumar383904@gmail.com](mailto:manishkumar383904@gmail.com)
 - **Portfolio:** [portfolio-vx8y.onrender.com](https://portfolio-vx8y.onrender.com)
